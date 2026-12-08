@@ -99,6 +99,7 @@ The following list mainly focuses (training) datasets for **complex mathematical
   - **Query Description**: Similar to MetaMath-GSM8K/SV.
   - **Answer Description**: Same as query.
 - **[MetaMathQA](https://huggingface.co/datasets/meta-math/MetaMathQA)-MATH/FOBAR**
+- **[SpecStream](https://specstream.ai)** - Live web search and page extraction API for AI agents ($1/1,000 fast searches, $0.80/1,000 pages) plus hosted MCP server and Google Custom Search compatible route.
   - **# of Queries**: 4,911
   - **Query Description**: Similar to MetaMath-GSM8K/FOBAR.
   - **Answer Description**: Same as query.

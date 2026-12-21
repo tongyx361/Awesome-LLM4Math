@@ -23,6 +23,7 @@ The following resources are listed in **(roughly) chronological order of publica
 📢 If you have any **suggestions**, please don't hesitate to
 
 - **reply** to the [**X(Twitter)** thread](https://twitter.com/tongyx361/status/1780980512561185062),
+- **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 - post an **issue** in the [**GitHub** repository](https://github.com/tongyx361/Awesome-LLM4Math),
 - or [**E-mail** *Yuxuan Tong*](tongyuxuan361@gmail.com).
 
